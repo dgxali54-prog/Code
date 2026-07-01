@@ -1,0 +1,48 @@
+{
+  "enabled": false,
+  "dmPunished": false,
+  "timeoutDuration": 3600000,
+  "banDeleteSeconds": 3600,
+  "botAdditions": {
+    "enabled": false,
+    "punishment": "kick",
+    "duration": 0
+  },
+  "unverifiedBots": {
+    "enabled": false,
+    "punishment": "kick",
+    "duration": 0
+  },
+  "noAvatar": {
+    "enabled": false,
+    "punishment": "kick",
+    "duration": 0
+  },
+  "suspiciousAccount": {
+    "enabled": false,
+    "punishment": "kick",
+    "minAge": 24,
+    "ageUnit": "hours",
+    "duration": 0
+  },
+  "advertisingName": {
+    "enabled": false,
+    "punishment": "kick",
+    "duration": 0
+  },
+  "accountAge": {
+    "enabled": false,
+    "punishment": "kick",
+    "minAge": 7,
+    "ageUnit": "days",
+    "duration": 0
+  },
+  "username": {
+    "enabled": false,
+    "punishment": "kick",
+    "postJoin": false,
+    "strictWords": [],
+    "wildcardWords": [],
+    "duration": 0
+  }
+}

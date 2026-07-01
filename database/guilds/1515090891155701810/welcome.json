@@ -1,0 +1,13 @@
+{
+  "enabled": false,
+  "channel": "",
+  "message": "Welcome {user} to {server}!",
+  "embed": true,
+  "color": "#5865f2",
+  "title": "Welcome!",
+  "image": "",
+  "thumbnail": "",
+  "dmEnabled": false,
+  "dmMessage": "Welcome to {server}!",
+  "autoRole": ""
+}

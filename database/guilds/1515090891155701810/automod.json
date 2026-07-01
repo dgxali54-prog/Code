@@ -1,0 +1,107 @@
+{
+  "spam": {
+    "enabled": false,
+    "heat": 10
+  },
+  "fastSpam": {
+    "enabled": false,
+    "heat": 10
+  },
+  "duplicateSpam": {
+    "enabled": false,
+    "heat": 10
+  },
+  "flood": {
+    "enabled": false,
+    "heat": 10
+  },
+  "massMention": {
+    "enabled": false,
+    "heat": 15,
+    "limit": 5
+  },
+  "everyoneMention": {
+    "enabled": false,
+    "heat": 15
+  },
+  "hereMention": {
+    "enabled": false,
+    "heat": 15
+  },
+  "badWords": {
+    "enabled": false,
+    "heat": 20
+  },
+  "customBlacklist": {
+    "enabled": false,
+    "heat": 25,
+    "words": []
+  },
+  "toxicWords": {
+    "enabled": false,
+    "heat": 20
+  },
+  "inviteLink": {
+    "enabled": false,
+    "heat": 25
+  },
+  "externalLink": {
+    "enabled": false,
+    "heat": 10
+  },
+  "scamLink": {
+    "enabled": false,
+    "heat": 50
+  },
+  "ipLogger": {
+    "enabled": false,
+    "heat": 50
+  },
+  "shortener": {
+    "enabled": false,
+    "heat": 10
+  },
+  "gifSpam": {
+    "enabled": false,
+    "heat": 10,
+    "limit": 3
+  },
+  "imageSpam": {
+    "enabled": false,
+    "heat": 10,
+    "limit": 3
+  },
+  "videoSpam": {
+    "enabled": false,
+    "heat": 10,
+    "limit": 2
+  },
+  "attachmentSpam": {
+    "enabled": false,
+    "heat": 10,
+    "limit": 3
+  },
+  "newAccount": {
+    "enabled": false,
+    "heat": 30,
+    "minAge": 604800000
+  },
+  "newMemberRaid": {
+    "enabled": false,
+    "heat": 35,
+    "limit": 5,
+    "duration": 10000
+  },
+  "suspiciousUsername": {
+    "enabled": false,
+    "heat": 15
+  },
+  "suspiciousBio": {
+    "enabled": false,
+    "heat": 15
+  },
+  "nsfw": {
+    "enabled": false,
+    "heat": 50
+  }
+}

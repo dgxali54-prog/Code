@@ -1,0 +1,16 @@
+{
+  "thresholds": {
+    "25": "warn",
+    "50": "timeout",
+    "75": "timeout",
+    "100": "kick",
+    "150": "ban"
+  },
+  "timeoutDuration": 300000,
+  "timeoutDurationLow": 300000,
+  "timeoutDurationHigh": 1800000,
+  "banDeleteSeconds": 3600,
+  "maxHeat": 200,
+  "decayRate": 5,
+  "decayInterval": 300000
+}

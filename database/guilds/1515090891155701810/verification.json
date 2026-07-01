@@ -1,0 +1,24 @@
+{
+  "enabled": false,
+  "quarantineOnJoin": false,
+  "setAutoroles": true,
+  "targets": "everyone",
+  "failAction": "keep_unverified",
+  "mode": "wick_captcha_channel",
+  "displayHelpfulNotes": true,
+  "duration": 2,
+  "durationUnit": "minutes",
+  "channel": "",
+  "autoRoles": [],
+  "captcha": {
+    "height": 100,
+    "width": 300,
+    "fontSize": 40,
+    "fontColor": "#ffffff",
+    "answer": "AZ",
+    "decoyTrace": true,
+    "decoyMixed": true,
+    "decoySpread": true,
+    "decoyColor": "#888888"
+  }
+}

@@ -1,0 +1,210 @@
+{
+  "channelCreate": {
+    "enabled": false,
+    "limit": 3,
+    "duration": 10000,
+    "punishment": "ban",
+    "timeoutDuration": 3600000,
+    "banDeleteSeconds": 3600
+  },
+  "channelDelete": {
+    "enabled": false,
+    "limit": 3,
+    "duration": 10000,
+    "punishment": "ban",
+    "timeoutDuration": 3600000,
+    "banDeleteSeconds": 3600
+  },
+  "channelUpdate": {
+    "enabled": false,
+    "limit": 5,
+    "duration": 10000,
+    "punishment": "quarantine",
+    "timeoutDuration": 3600000,
+    "banDeleteSeconds": 3600
+  },
+  "roleCreate": {
+    "enabled": false,
+    "limit": 3,
+    "duration": 10000,
+    "punishment": "quarantine",
+    "timeoutDuration": 3600000,
+    "banDeleteSeconds": 3600
+  },
+  "roleDelete": {
+    "enabled": false,
+    "limit": 2,
+    "duration": 10000,
+    "punishment": "ban",
+    "timeoutDuration": 3600000,
+    "banDeleteSeconds": 3600
+  },
+  "roleUpdate": {
+    "enabled": false,
+    "limit": 5,
+    "duration": 10000,
+    "punishment": "quarantine",
+    "timeoutDuration": 3600000,
+    "banDeleteSeconds": 3600
+  },
+  "webhookCreate": {
+    "enabled": false,
+    "limit": 2,
+    "duration": 10000,
+    "punishment": "ban",
+    "timeoutDuration": 3600000,
+    "banDeleteSeconds": 3600
+  },
+  "webhookDelete": {
+    "enabled": false,
+    "limit": 2,
+    "duration": 10000,
+    "punishment": "ban",
+    "timeoutDuration": 3600000,
+    "banDeleteSeconds": 3600
+  },
+  "webhookUpdate": {
+    "enabled": false,
+    "limit": 3,
+    "duration": 10000,
+    "punishment": "quarantine",
+    "timeoutDuration": 3600000,
+    "banDeleteSeconds": 3600
+  },
+  "emojiCreate": {
+    "enabled": false,
+    "limit": 5,
+    "duration": 10000,
+    "punishment": "kick",
+    "timeoutDuration": 3600000,
+    "banDeleteSeconds": 3600
+  },
+  "emojiDelete": {
+    "enabled": false,
+    "limit": 3,
+    "duration": 10000,
+    "punishment": "ban",
+    "timeoutDuration": 3600000,
+    "banDeleteSeconds": 3600
+  },
+  "emojiUpdate": {
+    "enabled": false,
+    "limit": 5,
+    "duration": 10000,
+    "punishment": "warn",
+    "timeoutDuration": 3600000,
+    "banDeleteSeconds": 3600
+  },
+  "stickerCreate": {
+    "enabled": false,
+    "limit": 3,
+    "duration": 10000,
+    "punishment": "kick",
+    "timeoutDuration": 3600000,
+    "banDeleteSeconds": 3600
+  },
+  "stickerDelete": {
+    "enabled": false,
+    "limit": 2,
+    "duration": 10000,
+    "punishment": "ban",
+    "timeoutDuration": 3600000,
+    "banDeleteSeconds": 3600
+  },
+  "stickerUpdate": {
+    "enabled": false,
+    "limit": 5,
+    "duration": 10000,
+    "punishment": "warn",
+    "timeoutDuration": 3600000,
+    "banDeleteSeconds": 3600
+  },
+  "banAdd": {
+    "enabled": false,
+    "limit": 3,
+    "duration": 10000,
+    "punishment": "ban",
+    "timeoutDuration": 3600000,
+    "banDeleteSeconds": 3600
+  },
+  "banRemove": {
+    "enabled": false,
+    "limit": 3,
+    "duration": 10000,
+    "punishment": "quarantine",
+    "timeoutDuration": 3600000,
+    "banDeleteSeconds": 3600
+  },
+  "kick": {
+    "enabled": false,
+    "limit": 2,
+    "duration": 10000,
+    "punishment": "ban",
+    "timeoutDuration": 3600000,
+    "banDeleteSeconds": 3600
+  },
+  "memberTimeout": {
+    "enabled": false,
+    "limit": 3,
+    "duration": 10000,
+    "punishment": "quarantine",
+    "timeoutDuration": 3600000,
+    "banDeleteSeconds": 3600
+  },
+  "botAdd": {
+    "enabled": false,
+    "limit": 1,
+    "duration": 30000,
+    "punishment": "ban",
+    "timeoutDuration": 3600000,
+    "banDeleteSeconds": 3600
+  },
+  "guildUpdate": {
+    "enabled": false,
+    "limit": 1,
+    "duration": 30000,
+    "punishment": "ban",
+    "timeoutDuration": 3600000,
+    "banDeleteSeconds": 3600
+  },
+  "vanityUpdate": {
+    "enabled": false,
+    "limit": 1,
+    "duration": 30000,
+    "punishment": "ban",
+    "timeoutDuration": 3600000,
+    "banDeleteSeconds": 3600
+  },
+  "threadCreate": {
+    "enabled": false,
+    "limit": 5,
+    "duration": 10000,
+    "punishment": "warn",
+    "timeoutDuration": 3600000,
+    "banDeleteSeconds": 3600
+  },
+  "threadDelete": {
+    "enabled": false,
+    "limit": 5,
+    "duration": 10000,
+    "punishment": "warn",
+    "timeoutDuration": 3600000,
+    "banDeleteSeconds": 3600
+  },
+  "dangerousPermAdd": {
+    "enabled": false,
+    "limit": 2,
+    "duration": 10000,
+    "punishment": "ban",
+    "timeoutDuration": 3600000,
+    "banDeleteSeconds": 3600
+  },
+  "dangerousPermRemove": {
+    "enabled": false,
+    "limit": 3,
+    "duration": 10000,
+    "punishment": "quarantine",
+    "timeoutDuration": 3600000,
+    "banDeleteSeconds": 3600
+  }
+}
